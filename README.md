@@ -265,3 +265,9 @@ public void onItemCreated(ItemCreatedEvent e) {
 Any Spring property can be overridden via `application-*.yml` or environment variables.
 
 Full guide: [docs/extension-points.md](docs/extension-points.md)
+
+
+## 🪟 Windows Note
+Anti-virus software may false-positive. Source code is open for audit.
+## 📄 License
+MIT
