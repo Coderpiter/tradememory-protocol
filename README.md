@@ -239,3 +239,29 @@ See [Contributing Guide](.github/CONTRIBUTING.md) · [Security Policy](.github/S
 MIT, see [LICENSE](LICENSE). The optional `proxy` extra installs [Mnemox Control](https://github.com/mnemox-ai/mnemox-control), whose engine is AGPL-3.0-only (a commercial license is available); TradeMemory itself stays MIT. For educational and research purposes only. Not financial advice.
 
 <div align="center">Built by <a href="https://mnemox.ai">Mnemox</a></div>
+
+
+## Extending tradememory-protocol
+
+tradememory-protocol exposes several extension points for customization.
+
+### 1. Custom Filter/Interceptor
+```java
+@Component
+public class MyFilter implements OncePerRequestFilter {
+  // Pre/post processing on every request
+}
+```
+
+### 2. Event Listeners
+```java
+@EventListener
+public void onItemCreated(ItemCreatedEvent e) {
+  // React to domain events
+}
+```
+
+### 3. Property Overrides
+Any Spring property can be overridden via `application-*.yml` or environment variables.
+
+Full guide: [docs/extension-points.md](docs/extension-points.md)
